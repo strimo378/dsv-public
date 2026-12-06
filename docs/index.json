@@ -1883,7 +1883,7 @@
         "clubs": 15,
         "events": 34,
         "heats": 69,
-        "relays": 5,
+        "relays": 7,
         "sessions": 2
       },
       "course": "",
@@ -1896,13 +1896,13 @@
       },
       "files": {
         "lef": {
-          "modified": "2026-05-14T02:43:34+00:00",
-          "sha256": "41e4831303554d7eefd1348bed1b9df37e62f697772c23200ae7fe6f05876651",
-          "size_bytes": 74351,
+          "modified": "2026-05-30T22:08:16+00:00",
+          "sha256": "6d758389eafb9e09359897330f8a123c5cde512f1f49645d5c8d9e6023a0f000",
+          "size_bytes": 75294,
           "url": "meetings/3722026/meldeergebnis.lef"
         },
         "meldeergebnis_pdf": {
-          "modified": "2026-05-10T00:40:14+00:00",
+          "modified": "2026-05-30T21:39:01+00:00",
           "sha256": "1f12e22779b41a62bd9d0e11e0ff0e5701f0315869c64a9e0667b6ee36bc424d",
           "size_bytes": 505826,
           "url": "meetings/3722026/meldeergebnis.pdf"
@@ -2643,6 +2643,678 @@
         }
       ],
       "start_date": "2026-05-17",
+      "status": "SEEDED",
+      "timing": "MANUAL"
+    },
+    {
+      "city": "Hallenbad Querenburg",
+      "counts": {
+        "athletes": 633,
+        "clubs": 81,
+        "events": 64,
+        "heats": 263,
+        "relays": 0,
+        "sessions": 5
+      },
+      "course": "",
+      "deadline": "",
+      "end_date": "2026-05-24",
+      "facility": {
+        "name": "Hallenbad Querenburg",
+        "street": "",
+        "zip": ""
+      },
+      "files": {
+        "lef": {
+          "modified": "2026-12-06T09:29:28+00:00",
+          "sha256": "ab6e34888e1f4f23ae5c1a77ec341a0cc1ad1256bc17c2496c36ca6718d75a81",
+          "size_bytes": 457854,
+          "url": "meetings/2392026/meldeergebnis.lef"
+        },
+        "meldeergebnis_pdf": {
+          "modified": "2026-12-06T09:29:28+00:00",
+          "sha256": "0d19d31904d62f806901ba795d2420ff2f0571cebba24a46ef21e25435a1cead",
+          "size_bytes": 1118977,
+          "url": "meetings/2392026/meldeergebnis.pdf"
+        }
+      },
+      "hostclub": "Team Bochum",
+      "meeting_id": "2392026",
+      "name": "LAST STOP: Bochum",
+      "nation": "GER",
+      "organizer": "Team Bochum",
+      "pool": {
+        "lanemax": 9,
+        "lanemin": 0,
+        "temperature": null,
+        "type": null
+      },
+      "sessions": [
+        {
+          "course": "",
+          "date": "2026-05-22",
+          "daytime": "15:45",
+          "name": "Abschnitt 1",
+          "number": 1
+        },
+        {
+          "course": "",
+          "date": "2026-05-23",
+          "daytime": "09:00",
+          "name": "Abschnitt 2",
+          "number": 2
+        },
+        {
+          "course": "",
+          "date": "2026-05-23",
+          "daytime": "14:30",
+          "name": "Abschnitt 3",
+          "number": 3
+        },
+        {
+          "course": "",
+          "date": "2026-05-24",
+          "daytime": "09:00",
+          "name": "Abschnitt 4",
+          "number": 4
+        },
+        {
+          "course": "",
+          "date": "2026-05-24",
+          "daytime": "13:45",
+          "name": "Abschnitt 5",
+          "number": 5
+        }
+      ],
+      "start_date": "2026-05-22",
+      "status": "SEEDED",
+      "timing": ""
+    },
+    {
+      "city": "Hannover",
+      "counts": {
+        "athletes": 494,
+        "clubs": 92,
+        "events": 55,
+        "heats": 247,
+        "relays": 75,
+        "sessions": 5
+      },
+      "course": "LCM",
+      "deadline": "",
+      "end_date": "2026-05-31",
+      "facility": {
+        "name": "Deutsche Hochschulmeisterschaft Schwimmen 2026",
+        "street": "Robert-Enke-Str. 5",
+        "zip": ""
+      },
+      "files": {
+        "lef": {
+          "modified": "2026-05-30T22:06:02+00:00",
+          "sha256": "85569d95ca1a1e88b537131568451d701016c297c95b5e334b7bb09f4e52da53",
+          "size_bytes": 382398,
+          "url": "meetings/9262026/meldeergebnis.lef"
+        },
+        "meldeergebnis_pdf": {
+          "modified": "2026-05-30T22:06:02+00:00",
+          "sha256": "36abac2fbb18297536174868a2d243b5a4ee1b1a892a07b908ade423a68d7c48",
+          "size_bytes": 456075,
+          "url": "meetings/9262026/meldeergebnis.pdf"
+        }
+      },
+      "hostclub": "Hochschulsport Hannover und SGS Hannover",
+      "meeting_id": "9262026",
+      "name": "Wettkampfbecken",
+      "nation": "Deutschland",
+      "organizer": "Allgemeiner Deutscher Hochschulsportverband (adh)",
+      "pool": {
+        "lanemax": 8,
+        "lanemin": 1,
+        "temperature": null,
+        "type": null
+      },
+      "sessions": [
+        {
+          "course": "LCM",
+          "date": "2026-05-29",
+          "daytime": "16:00",
+          "name": "Abschnitt 1",
+          "number": 1
+        },
+        {
+          "course": "LCM",
+          "date": "2026-05-30",
+          "daytime": "10:00",
+          "name": "Abschnitt 2",
+          "number": 2
+        },
+        {
+          "course": "LCM",
+          "date": "2026-05-30",
+          "daytime": "14:27",
+          "name": "Abschnitt 3",
+          "number": 3
+        },
+        {
+          "course": "LCM",
+          "date": "2026-05-31",
+          "daytime": "10:00",
+          "name": "Abschnitt 4",
+          "number": 4
+        },
+        {
+          "course": "LCM",
+          "date": "2026-05-31",
+          "daytime": "14:02",
+          "name": "Abschnitt 5",
+          "number": 5
+        }
+      ],
+      "start_date": "2026-05-29",
+      "status": "SEEDED",
+      "timing": "AUTOMATIC"
+    },
+    {
+      "city": "Trier",
+      "counts": {
+        "athletes": 363,
+        "clubs": 21,
+        "events": 67,
+        "heats": 307,
+        "relays": 34,
+        "sessions": 6
+      },
+      "course": "LCM",
+      "deadline": "2026-05-20",
+      "end_date": "2026-05-31",
+      "facility": {
+        "name": "",
+        "street": "",
+        "zip": ""
+      },
+      "files": {
+        "lef": {
+          "modified": "2026-05-31T00:19:09+00:00",
+          "sha256": "841e73c9d085a31c4768a6bde15955051f7bc09ecc854f1219559803e368ec3d",
+          "size_bytes": 349728,
+          "url": "meetings/2282026/meldeergebnis.lef"
+        },
+        "meldeergebnis_pdf": {
+          "modified": "2026-05-31T00:19:09+00:00",
+          "sha256": "79ae6ada1ce2499259e0c0b39d7f3707d836ca1c920c205f0d6eeacfd69a8341",
+          "size_bytes": 337706,
+          "url": "meetings/2282026/meldeergebnis.pdf"
+        }
+      },
+      "hostclub": "SSV Trier",
+      "meeting_id": "2282026",
+      "name": "43. Int. Peter und Paul Schwimmfest",
+      "nation": "GER",
+      "organizer": "SSV Trier",
+      "pool": {
+        "lanemax": null,
+        "lanemin": null,
+        "temperature": null,
+        "type": ""
+      },
+      "sessions": [
+        {
+          "course": "",
+          "date": "2026-05-30",
+          "daytime": "09:30",
+          "name": "",
+          "number": 1
+        },
+        {
+          "course": "",
+          "date": "2026-05-30",
+          "daytime": "01:00",
+          "name": "",
+          "number": 2
+        },
+        {
+          "course": "",
+          "date": "2026-05-30",
+          "daytime": "00:30",
+          "name": "",
+          "number": 3
+        },
+        {
+          "course": "",
+          "date": "2026-05-30",
+          "daytime": "00:30",
+          "name": "",
+          "number": 4
+        },
+        {
+          "course": "",
+          "date": "2026-05-31",
+          "daytime": "09:30",
+          "name": "",
+          "number": 5
+        },
+        {
+          "course": "",
+          "date": "2026-05-31",
+          "daytime": "00:30",
+          "name": "",
+          "number": 6
+        }
+      ],
+      "start_date": "2026-05-30",
+      "status": "",
+      "timing": "AUTOMATIC"
+    },
+    {
+      "city": "Hallenbad Twist",
+      "counts": {
+        "athletes": 213,
+        "clubs": 11,
+        "events": 41,
+        "heats": 243,
+        "relays": 16,
+        "sessions": 5
+      },
+      "course": "",
+      "deadline": "",
+      "end_date": "2026-05-31",
+      "facility": {
+        "name": "Hallenbad Twist",
+        "street": "",
+        "zip": ""
+      },
+      "files": {
+        "lef": {
+          "modified": "2026-05-30T22:00:27+00:00",
+          "sha256": "e2cc0cda94a0633b5b98b8ad930fd681a1db0493a0eb274da3344dc1564a6b1b",
+          "size_bytes": 221674,
+          "url": "meetings/2662026/meldeergebnis.lef"
+        },
+        "meldeergebnis_pdf": {
+          "modified": "2026-05-30T22:00:27+00:00",
+          "sha256": "d73448d585f26c680bc8220f88687c3bd7aa385904f0ec34480de7a58322c7a5",
+          "size_bytes": 654172,
+          "url": "meetings/2662026/meldeergebnis.pdf"
+        }
+      },
+      "hostclub": "SC Twist",
+      "meeting_id": "2662026",
+      "name": "32. Int. Birkhahnschwimmfest",
+      "nation": "GER",
+      "organizer": "SC Twist",
+      "pool": {
+        "lanemax": 4,
+        "lanemin": 1,
+        "temperature": null,
+        "type": null
+      },
+      "sessions": [
+        {
+          "course": "",
+          "date": "2026-05-30",
+          "daytime": "09:00",
+          "name": "Abschnitt 1",
+          "number": 1
+        },
+        {
+          "course": "",
+          "date": "2026-05-30",
+          "daytime": "10:33",
+          "name": "Abschnitt 2",
+          "number": 2
+        },
+        {
+          "course": "",
+          "date": "2026-05-30",
+          "daytime": "13:51",
+          "name": "Abschnitt 3",
+          "number": 3
+        },
+        {
+          "course": "",
+          "date": "2026-05-31",
+          "daytime": "09:30",
+          "name": "Abschnitt 4",
+          "number": 4
+        },
+        {
+          "course": "",
+          "date": "2026-05-31",
+          "daytime": "13:48",
+          "name": "Abschnitt 5",
+          "number": 5
+        }
+      ],
+      "start_date": "2026-05-30",
+      "status": "SEEDED",
+      "timing": ""
+    },
+    {
+      "city": "Bramsche",
+      "counts": {
+        "athletes": 232,
+        "clubs": 15,
+        "events": 30,
+        "heats": 256,
+        "relays": 18,
+        "sessions": 3
+      },
+      "course": "SCM",
+      "deadline": "",
+      "end_date": "2026-05-30",
+      "facility": {
+        "name": "Hase-Bad Bramsche",
+        "street": "Malgartener Str. 49",
+        "zip": "49565 Bramsche"
+      },
+      "files": {
+        "lef": {
+          "modified": "2026-05-30T22:00:29+00:00",
+          "sha256": "8af4bce866447451016961f1ec3d689146d612444dbfa843213808a49dc2ac59",
+          "size_bytes": 197843,
+          "url": "meetings/6122026/meldeergebnis.lef"
+        },
+        "meldeergebnis_pdf": {
+          "modified": "2026-05-30T22:00:29+00:00",
+          "sha256": "7275a36f783b4689df7c5fb114435018dd90cc031e14fa8cd725df438930531d",
+          "size_bytes": 160156,
+          "url": "meetings/6122026/meldeergebnis.pdf"
+        }
+      },
+      "hostclub": "Tus Bramsche / TSV Ueffeln",
+      "meeting_id": "6122026",
+      "name": "6. Hase-Bad-Cup",
+      "nation": "GER",
+      "organizer": "TuS Bramsche / TSV Ueffeln",
+      "pool": {
+        "lanemax": 4,
+        "lanemin": 1,
+        "temperature": null,
+        "type": null
+      },
+      "sessions": [
+        {
+          "course": "SCM",
+          "date": "2026-05-30",
+          "daytime": "10:00",
+          "name": "Abschnitt 1",
+          "number": 1
+        },
+        {
+          "course": "SCM",
+          "date": "2026-05-30",
+          "daytime": "00:00",
+          "name": "Abschnitt 2",
+          "number": 2
+        },
+        {
+          "course": "SCM",
+          "date": "2026-05-30",
+          "daytime": "00:00",
+          "name": "Abschnitt 3",
+          "number": 3
+        }
+      ],
+      "start_date": "2026-05-30",
+      "status": "SEEDED",
+      "timing": ""
+    },
+    {
+      "city": "Kamen",
+      "counts": {
+        "athletes": 319,
+        "clubs": 29,
+        "events": 51,
+        "heats": 151,
+        "relays": 0,
+        "sessions": 4
+      },
+      "course": "LCM",
+      "deadline": "",
+      "end_date": "2026-05-31",
+      "facility": {
+        "name": "Sesekebad Kamen",
+        "street": "Am Schwimmbad 8",
+        "zip": "59174 Kamen"
+      },
+      "files": {
+        "lef": {
+          "modified": "2026-05-30T22:02:31+00:00",
+          "sha256": "77297308fde863867e1caef46e0646e3612d32730973562220aba8b94c0eed8b",
+          "size_bytes": 214408,
+          "url": "meetings/7562026/meldeergebnis.lef"
+        },
+        "meldeergebnis_pdf": {
+          "modified": "2026-05-30T22:02:31+00:00",
+          "sha256": "58b5cb473cfad2b08302b0d8148fb7b3a10179853c47b3b2545085a116d1c474",
+          "size_bytes": 178122,
+          "url": "meetings/7562026/meldeergebnis.pdf"
+        }
+      },
+      "hostclub": "SV Kamen 1891 e.V.",
+      "meeting_id": "7562026",
+      "name": "40.Sparkassen-Swim-Open und 22.Sparkassen-Masterspokal",
+      "nation": "GER",
+      "organizer": "SV Kamen 1891 e.V.",
+      "pool": {
+        "lanemax": 8,
+        "lanemin": 2,
+        "temperature": null,
+        "type": null
+      },
+      "sessions": [
+        {
+          "course": "LCM",
+          "date": "2026-05-30",
+          "daytime": "10:00",
+          "name": "Abschnitt 1",
+          "number": 1
+        },
+        {
+          "course": "LCM",
+          "date": "2026-05-30",
+          "daytime": "13:08",
+          "name": "Abschnitt 2",
+          "number": 2
+        },
+        {
+          "course": "LCM",
+          "date": "2026-05-31",
+          "daytime": "10:00",
+          "name": "Abschnitt 3",
+          "number": 3
+        },
+        {
+          "course": "LCM",
+          "date": "2026-05-31",
+          "daytime": "13:15",
+          "name": "Abschnitt 4",
+          "number": 4
+        }
+      ],
+      "start_date": "2026-05-30",
+      "status": "SEEDED",
+      "timing": "MANUAL"
+    },
+    {
+      "city": "Göttingen",
+      "counts": {
+        "athletes": 263,
+        "clubs": 27,
+        "events": 27,
+        "heats": 91,
+        "relays": 6,
+        "sessions": 1
+      },
+      "course": "SCM",
+      "deadline": "",
+      "end_date": "2026-05-30",
+      "facility": {
+        "name": "Universitätsschwimmhalle (IFL)",
+        "street": "Gutenbergstraße 60",
+        "zip": "37073 Göttingen"
+      },
+      "files": {
+        "lef": {
+          "modified": "2026-05-31T00:20:22+00:00",
+          "sha256": "f4e9ae4b4f9e1306a27dcaed1e8a8689adcb61bf7b601094cb2dde5449c6cb97",
+          "size_bytes": 121943,
+          "url": "meetings/8182026/meldeergebnis.lef"
+        },
+        "meldeergebnis_pdf": {
+          "modified": "2026-05-31T00:20:22+00:00",
+          "sha256": "709be425f07c60d4097fcdc9714938ecd22edc93452f7117d89b4850767b00fc",
+          "size_bytes": 54295,
+          "url": "meetings/8182026/meldeergebnis.pdf"
+        }
+      },
+      "hostclub": "TWG 1861 Göttingen/Wasserfreunde Northeim 1985 e.V.",
+      "meeting_id": "8182026",
+      "name": "1. Nachwuchsmehrkampf",
+      "nation": "GER",
+      "organizer": "TWG 1861 Göttingen/Wasserfreunde Northeim 1985 e.V.",
+      "pool": {
+        "lanemax": 5,
+        "lanemin": 1,
+        "temperature": null,
+        "type": null
+      },
+      "sessions": [
+        {
+          "course": "SCM",
+          "date": "2026-05-30",
+          "daytime": "10:30",
+          "name": "Abschnitt 1",
+          "number": 1
+        }
+      ],
+      "start_date": "2026-05-30",
+      "status": "SEEDED",
+      "timing": "MANUAL"
+    },
+    {
+      "city": "Marsberg",
+      "counts": {
+        "athletes": 247,
+        "clubs": 18,
+        "events": 24,
+        "heats": 213,
+        "relays": 53,
+        "sessions": 2
+      },
+      "course": "SCM",
+      "deadline": "2026-05-21",
+      "end_date": "2026-05-31",
+      "facility": {
+        "name": "",
+        "street": "",
+        "zip": ""
+      },
+      "files": {
+        "lef": {
+          "modified": "2026-05-31T00:19:10+00:00",
+          "sha256": "f58140f673462faedabd11616cd28283372de66ab64f24c63f1238d454a3085b",
+          "size_bytes": 222883,
+          "url": "meetings/2732026/meldeergebnis.lef"
+        },
+        "meldeergebnis_pdf": {
+          "modified": "2026-05-31T00:19:10+00:00",
+          "sha256": "4d6473ae1212fd40699416dea0f36b4f70d678d6cbc7b9c11966a8adfd2c959b",
+          "size_bytes": 196728,
+          "url": "meetings/2732026/meldeergebnis.pdf"
+        }
+      },
+      "hostclub": "Schwimmverein Marsberg 1961 e.V.",
+      "meeting_id": "2732026",
+      "name": "49. Marsberger Schwimmertag",
+      "nation": "GER",
+      "organizer": "Schwimmverein Marsberg 1961 e.V.",
+      "pool": {
+        "lanemax": null,
+        "lanemin": null,
+        "temperature": null,
+        "type": ""
+      },
+      "sessions": [
+        {
+          "course": "",
+          "date": "2026-05-31",
+          "daytime": "09:00",
+          "name": "",
+          "number": 1
+        },
+        {
+          "course": "",
+          "date": "2026-05-31",
+          "daytime": "01:00",
+          "name": "",
+          "number": 2
+        }
+      ],
+      "start_date": "2026-05-31",
+      "status": "",
+      "timing": ""
+    },
+    {
+      "city": "Bad Homburg",
+      "counts": {
+        "athletes": 208,
+        "clubs": 47,
+        "events": 38,
+        "heats": 109,
+        "relays": 25,
+        "sessions": 2
+      },
+      "course": "",
+      "deadline": "",
+      "end_date": "2026-05-31",
+      "facility": {
+        "name": "Seedambad Bad Homburg",
+        "street": "Seedamweg 7",
+        "zip": "61352 Bad Homburg"
+      },
+      "files": {
+        "lef": {
+          "modified": "2026-05-30T22:02:29+00:00",
+          "sha256": "78f5dc21f7b8c0bb99a74c02b01ded84eb952df17b5f14bc11fd77f683be113e",
+          "size_bytes": 142860,
+          "url": "meetings/6492026/meldeergebnis.lef"
+        },
+        "meldeergebnis_pdf": {
+          "modified": "2026-05-30T22:02:29+00:00",
+          "sha256": "622151a4822d460353fec95a1dce85a6a1087042c58175d62226a4d62066af0a",
+          "size_bytes": 1113350,
+          "url": "meetings/6492026/meldeergebnis.pdf"
+        }
+      },
+      "hostclub": "Bad Homburger SC",
+      "meeting_id": "6492026",
+      "name": "Hessische Mastersmeisterschaften & Bezirkskindervergleich 2026",
+      "nation": "GER",
+      "organizer": "Hessischer Schwimmverband e.V.",
+      "pool": {
+        "lanemax": 8,
+        "lanemin": 1,
+        "temperature": null,
+        "type": null
+      },
+      "sessions": [
+        {
+          "course": "",
+          "date": "2026-05-31",
+          "daytime": "10:30",
+          "name": "Abschnitt 1",
+          "number": 1
+        },
+        {
+          "course": "",
+          "date": "2026-05-31",
+          "daytime": "14:39",
+          "name": "Abschnitt 2",
+          "number": 2
+        }
+      ],
+      "start_date": "2026-05-31",
       "status": "SEEDED",
       "timing": "MANUAL"
     }
